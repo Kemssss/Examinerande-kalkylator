@@ -3,3 +3,24 @@
     margin:0;
     padding:0;
 }
+
+.calc{
+    background-color:grey;
+    width:70%;
+    height:70%;
+    border-radius:10px;
+    outline:black;
+}
+
+.screen{
+
+}
+
+.buttons{
+
+}
+
+.cen{
+    display:grid;
+    place-content:center;
+}
